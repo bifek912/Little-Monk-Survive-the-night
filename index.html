@@ -26,7 +26,12 @@
 *{box-sizing:border-box;min-width:0}
 html,body{height:100%;margin:0}
 body{background:var(--bg);color:var(--ink);font:16px/1.45 Nunito,system-ui,sans-serif;overflow:hidden;overscroll-behavior:none;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent;-webkit-touch-callout:none}
-#c{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none}
+#c{position:fixed;top:0;left:0;width:100%;height:var(--appH,100%);display:block;touch-action:none}
+#topfade{display:none;position:fixed;left:0;right:0;top:0;pointer-events:none;background:linear-gradient(var(--bg) 0,var(--bg) calc(100% - 28px),rgba(11,26,20,0))}
+.iosapp #topfade{display:block;height:calc(env(safe-area-inset-top,0px) + 46px)}
+.iosapp #hud{padding-top:calc(env(safe-area-inset-top,0px) + 46px)}
+.iosapp .ov{padding-top:calc(env(safe-area-inset-top,0px) + 46px)}
+.iosapp .gear{top:calc(env(safe-area-inset-top,0px) + 46px)}
 button{font:inherit;color:inherit;cursor:pointer}
 button:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
 #hud{position:fixed;left:0;right:0;top:0;max-width:760px;margin:0 auto;padding:calc(env(safe-area-inset-top,0px) + 10px) max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px));pointer-events:none}
@@ -66,7 +71,7 @@ button:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
 #banner.on{animation:ban 2.6s ease-out forwards}
 @keyframes ban{0%{opacity:0;transform:scale(.7)}12%{opacity:1;transform:scale(1.06)}20%{transform:scale(1)}80%{opacity:1}100%{opacity:0}}
 @media (prefers-reduced-motion:reduce){#banner.on{animation:none;opacity:1}}
-.ov{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:max(16px,env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) max(16px,env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));overflow-y:auto}
+.ov{position:fixed;top:0;left:0;right:0;height:var(--appH,100%);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:max(16px,env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) max(16px,env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));overflow-y:auto}
 .ov[hidden]{display:none}
 .dim{background:rgba(3,10,7,.66)}
 #menu{justify-content:space-between;background:linear-gradient(180deg,rgba(5,13,10,.9) 0%,rgba(5,13,10,0) 34%,rgba(5,13,10,0) 52%,rgba(5,13,10,.94) 82%)}
@@ -136,7 +141,7 @@ h1 .t2{font-size:.36em;letter-spacing:.04em;margin-top:.22em;color:#ffe7a8;text-
 .toast{display:inline-flex;align-items:center;gap:8px;margin-top:10px;padding:8px 12px;border-radius:14px;background:rgba(43,34,16,.94);border:2px solid #b9832a;color:var(--gold);font-weight:800;font-size:15px;line-height:1.3;opacity:0;transform:translateY(-6px);transition:opacity .25s,transform .25s;max-width:100%}
 .toast.on{opacity:1;transform:none}
 .toast svg{width:22px;height:22px;flex:none}
-#stk{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom,0px) + 22px);transform:translateX(-50%);text-align:center;pointer-events:none;opacity:0;transition:opacity .2s;white-space:nowrap}
+#stk{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom,0px) + 22px - var(--gapB,0px));transform:translateX(-50%);text-align:center;pointer-events:none;opacity:0;transition:opacity .2s;white-space:nowrap}
 #stk.on{opacity:1}
 #stk b{display:block;font:30px/1 'Lilita One',system-ui,sans-serif;color:var(--gold);text-shadow:0 3px 0 #3a2606,0 0 12px rgba(0,0,0,.7)}
 #stk span{font-weight:800;font-size:14px;color:#fff3c4;text-shadow:0 1px 3px #000}
@@ -198,7 +203,7 @@ h1 .t2{font-size:.36em;letter-spacing:.04em;margin-top:.22em;color:#ffe7a8;text-
 .langs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;background:var(--deep);padding:4px;border-radius:14px}
 .langs button{min-height:44px;border:0;border-radius:10px;background:transparent;font-weight:800;font-size:16px;color:var(--mut)}
 .langs button[aria-checked=true]{background:var(--gold);color:#2a1a05}
-.jstatic #stk{bottom:calc(env(safe-area-inset-bottom,0px) + 200px)}
+.jstatic #stk{bottom:calc(env(safe-area-inset-bottom,0px) + 200px - var(--gapB,0px))}
 @media (prefers-reduced-motion:reduce){.sw,.sw::after{transition:none}}
 .shop .sub{font-weight:600;color:#c4d6ca;line-height:1.4}
 .brk{text-align:center;color:var(--mut);font-size:14px;font-weight:800;margin:6px 0 12px}
@@ -206,6 +211,7 @@ h1 .t2{font-size:.36em;letter-spacing:.04em;margin-top:.22em;color:#ffe7a8;text-
 </head>
 <body>
 <canvas id="c" data-i18n-aria="glade" aria-label="Forest glade"></canvas>
+<div id="topfade"></div>
 <div id="hud" hidden>
   <div class="row">
     <div class="lv" id="lv">1</div>
@@ -255,6 +261,7 @@ h1 .t2{font-size:.36em;letter-spacing:.04em;margin-top:.22em;color:#ffe7a8;text-
   <button class="big" id="s_ok" style="margin-top:10px" data-i18n="done"></button>
 </div></div>
 <div id="sab" style="position:fixed;bottom:0;left:0;width:1px;height:env(safe-area-inset-bottom,0px);visibility:hidden;pointer-events:none"></div>
+<div id="sat" style="position:fixed;top:0;left:0;width:1px;height:env(safe-area-inset-top,0px);visibility:hidden;pointer-events:none"></div>
 <div class="ov dim" id="shop" hidden><div class="card shop">
   <div class="shead"><h2 data-i18n="shopTitle"></h2><span class="chip" id="schip"></span></div>
   <p class="sub" style="text-align:left" data-i18n="shopSub"></p>
@@ -271,7 +278,11 @@ const $=id=>document.getElementById(id);
 const cv=$('c'),cx=cv.getContext('2d');
 let W=1,H=1,DPR=1;
 let SAB=0;
-function resize(){DPR=Math.min(2,window.devicePixelRatio||1);W=Math.max(1,innerWidth);H=Math.max(1,innerHeight);cv.width=Math.round(W*DPR);cv.height=Math.round(H*DPR);const sb=$('sab');SAB=sb?sb.offsetHeight:0;}
+/* iPhone home-screen app: iOS blurs the top edge and reports the screen one status bar too short, so we pad the top and stretch to the real bottom */
+const IOSAPP=navigator.standalone===true;if(IOSAPP)document.documentElement.classList.add('iosapp');
+function appGap(){if(!IOSAPP)return 0;const land=innerWidth>innerHeight,full=land?Math.min(screen.width,screen.height):Math.max(screen.width,screen.height),d=Math.round(full-innerHeight),t=$('sat'),st=t?t.offsetHeight:0;return st>0&&Math.abs(d-st)<=4?d:0;}
+function resize(){DPR=Math.min(2,window.devicePixelRatio||1);W=Math.max(1,innerWidth);const gap=appGap();H=Math.max(1,innerHeight+gap);
+  const rs=document.documentElement.style;rs.setProperty('--appH',H+'px');rs.setProperty('--gapB',gap+'px');cv.width=Math.round(W*DPR);cv.height=Math.round(H*DPR);const sb=$('sab');SAB=sb?sb.offsetHeight:0;}
 addEventListener('resize',resize);resize();
 
 const TAU=Math.PI*2;
