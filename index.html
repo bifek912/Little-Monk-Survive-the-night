@@ -8,7 +8,7 @@
 <meta name="apple-mobile-web-app-title" content="Little Monk">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
 <meta name="description" content="Little Monk: Survive the Night. A tiny survivor game: hold out as long as you can on a forest glade at night.">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
@@ -28,10 +28,10 @@ html,body{height:100%;margin:0}
 body{background:var(--bg);color:var(--ink);font:16px/1.45 Nunito,system-ui,sans-serif;overflow:hidden;overscroll-behavior:none;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent;-webkit-touch-callout:none}
 #c{position:fixed;top:0;left:0;width:100%;height:var(--appH,100%);display:block;touch-action:none}
 #topfade{display:none;position:fixed;left:0;right:0;top:0;pointer-events:none;background:linear-gradient(var(--bg) 0,var(--bg) calc(100% - 28px),rgba(11,26,20,0))}
-.iosapp #topfade{display:block;height:calc(env(safe-area-inset-top,0px) + 46px)}
-.iosapp #hud{padding-top:calc(env(safe-area-inset-top,0px) + 46px)}
-.iosapp .ov{padding-top:calc(env(safe-area-inset-top,0px) + 46px)}
-.iosapp .gear{top:calc(env(safe-area-inset-top,0px) + 46px)}
+.iosunder #topfade{display:block;height:calc(env(safe-area-inset-top,0px) + 46px)}
+.iosunder #hud{padding-top:calc(env(safe-area-inset-top,0px) + 46px)}
+.iosunder .ov{padding-top:calc(env(safe-area-inset-top,0px) + 46px)}
+.iosunder .gear{top:calc(env(safe-area-inset-top,0px) + 46px)}
 #botfade{display:none;position:fixed;left:0;right:0;top:calc(var(--appH,100%) - 30px);height:30px;pointer-events:none;background:linear-gradient(rgba(11,26,20,0),var(--bg))}
 .iosband #botfade{display:block}
 .iosband .ov{padding-bottom:18px}
@@ -288,7 +288,8 @@ let SAB=0;
    so we keep the HUD below the blur, fit the game to the visible window and fade its bottom edge into that strip */
 const IOSAPP=navigator.standalone===true;if(IOSAPP)document.documentElement.classList.add('iosapp');
 function resize(){DPR=Math.min(2,window.devicePixelRatio||1);W=Math.max(1,innerWidth);let vh=innerHeight;const de=document.documentElement;
-  if(IOSAPP){const ch=de.clientHeight;if(ch>0)vh=Math.min(vh,ch);const land=innerWidth>innerHeight,full=land?Math.min(screen.width,screen.height):Math.max(screen.width,screen.height);de.classList.toggle('iosband',full-vh>=40);}
+  if(IOSAPP){const ch=de.clientHeight;if(ch>0)vh=Math.min(vh,ch);const land=innerWidth>innerHeight,full=land?Math.min(screen.width,screen.height):Math.max(screen.width,screen.height),t=$('sat'),under=!!(t&&t.offsetHeight>0);
+    de.classList.toggle('iosunder',under);de.classList.toggle('iosband',under&&full-vh>=40);}
   H=Math.max(1,vh);de.style.setProperty('--appH',H+'px');cv.width=Math.round(W*DPR);cv.height=Math.round(H*DPR);const sb=$('sab');SAB=sb&&!document.documentElement.classList.contains('iosband')?sb.offsetHeight:0;}
 addEventListener('resize',resize);resize();
 
