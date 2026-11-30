@@ -261,6 +261,7 @@ h1 .t2{font-size:.36em;letter-spacing:.04em;margin-top:.22em;color:#ffe7a8;text-
   <h2 style="text-align:left;margin-bottom:6px" data-i18n="settings"></h2>
   <div class="set col"><div><b data-i18n="language"></b></div><div class="langs" id="s_lang" role="radiogroup" data-i18n-aria="language"></div></div>
   <div class="set"><div><b data-i18n="sound"></b><small data-i18n="soundD"></small></div><button class="sw" id="s_snd" role="switch" aria-checked="true" data-i18n-aria="sound"></button></div>
+  <div class="set"><div><b data-i18n="music"></b><small data-i18n="musicD"></small></div><button class="sw" id="s_mus" role="switch" aria-checked="true" data-i18n-aria="music"></button></div>
   <div class="set col"><div><b data-i18n="joystick"></b><small id="s_joyd"></small></div><div class="seg" role="radiogroup" data-i18n-aria="joyType"><button id="s_jf" role="radio" aria-checked="true" data-i18n="joyFloat"></button><button id="s_js" role="radio" aria-checked="false" data-i18n="joyStatic"></button></div></div>
   <div class="set"><div><b data-i18n="dmgNums"></b><small data-i18n="dmgNumsD"></small></div><button class="sw" id="s_dmg" role="switch" aria-checked="true" data-i18n-aria="dmgNums"></button></div>
   <button class="big" id="s_ok" style="margin-top:10px" data-i18n="done"></button>
@@ -442,7 +443,7 @@ ui:{locked:'locked',time:'Time',enemies:'Enemies',kills:'Defeated',tagline:'Surv
   hint:'Drag your finger across the screen to move. You attack automatically. On a computer: WASD or arrow keys.',lvlTitle:'Level up!',lvlSub:'Choose one power',pause:'Paused',yourPowers:'Your powers',resume:'Resume',settings:'Settings',endRun:'End run',
   statTime:'Time',statLvl:'Level',statKills:'Defeated',amberEarned:'Amber earned',again:'Play again',powerUpgrades:'Power upgrades',menu:'Menu',chest:'Chest!',royalChest:'Royal chest!',great:'Great!',
   questsTitle:'Quests',daily:'Daily quests',dailyNew:'new at midnight',achievements:'Achievements',cloaks:'Cloaks',cloaksFor:'earned with achievements',back:'Back',
-  sound:'Sound',soundD:'Sound effects in the game.',joystick:'Joystick',joyFloat:'Floating',joyStatic:'Fixed',joyFloatD:'The joystick appears wherever you touch the screen.',joyStaticD:'The fixed joystick always sits at the bottom of the screen. Grab it with your thumb.',
+  sound:'Sound',soundD:'Sound effects in the game.',music:'Music',musicD:'Calm background music.',joystick:'Joystick',joyFloat:'Floating',joyStatic:'Fixed',joyFloatD:'The joystick appears wherever you touch the screen.',joyStaticD:'The fixed joystick always sits at the bottom of the screen. Grab it with your thumb.',
   dmgNums:'Damage numbers',dmgNumsD:'Show above enemies how much damage your powers deal.',language:'Language',done:'Done',
   shopTitle:'Upgrades',shopSub:'Upgrades are permanent and work in every game in which you get that power. You earn amber every night.',refund:'Refund spent amber',refundSure:'Are you sure? Tap again to refund everything',
   might:'Might',tempo:'Tempo',dmgLine:'Damage +{v}%',maxed:'Max',buyFor:'{t}: buy for {c}',tagNew:'New',tagAw:'Awakening',tagEvo:'Evolution',tagInf:'No limit',have:'You have {n}',
@@ -488,7 +489,7 @@ ui:{locked:'zablokowany',time:'Czas',enemies:'Wrogowie',kills:'Pokonani',tagline
   hint:'Przesuwaj palcem po ekranie, żeby chodzić. Atakujesz sam. Na komputerze: WASD lub strzałki.',lvlTitle:'Nowy poziom!',lvlSub:'Wybierz jedną moc',pause:'Pauza',yourPowers:'Twoje moce',resume:'Wznów',settings:'Ustawienia',endRun:'Zakończ grę',
   statTime:'Czas',statLvl:'Poziom',statKills:'Pokonani',amberEarned:'Zdobyty bursztyn',again:'Jeszcze raz',powerUpgrades:'Ulepszenia mocy',menu:'Menu',chest:'Skrzynia!',royalChest:'Królewska skrzynia!',great:'Super!',
   questsTitle:'Zadania',daily:'Zadania dnia',dailyNew:'nowe o północy',achievements:'Osiągnięcia',cloaks:'Płaszcze',cloaksFor:'za osiągnięcia',back:'Wróć',
-  sound:'Dźwięk',soundD:'Efekty dźwiękowe w grze.',joystick:'Joystick',joyFloat:'Pływający',joyStatic:'Stały',joyFloatD:'Joystick pojawia się tam, gdzie dotkniesz ekranu.',joyStaticD:'Stały joystick jest zawsze na dole ekranu, złap go kciukiem.',
+  sound:'Dźwięk',soundD:'Efekty dźwiękowe w grze.',music:'Muzyka',musicD:'Spokojna muzyka w tle.',joystick:'Joystick',joyFloat:'Pływający',joyStatic:'Stały',joyFloatD:'Joystick pojawia się tam, gdzie dotkniesz ekranu.',joyStaticD:'Stały joystick jest zawsze na dole ekranu, złap go kciukiem.',
   dmgNums:'Liczby obrażeń',dmgNumsD:'Pokazuj nad wrogami, ile obrażeń zadają moce.',language:'Język',done:'Gotowe',
   shopTitle:'Ulepszenia',shopSub:'Ulepszenia zostają na stałe i działają w każdej grze, w której zdobędziesz daną moc. Bursztyn dostajesz za każdą noc.',refund:'Zwróć wydany bursztyn',refundSure:'Na pewno? Dotknij jeszcze raz, żeby wszystko zwrócić',
   might:'Siła',tempo:'Tempo',dmgLine:'Obrażenia +{v}%',maxed:'Maks.',buyFor:'{t}: kup za {c}',tagNew:'Nowa',tagAw:'Przebudzenie',tagEvo:'Ewolucja',tagInf:'Bez limitu',have:'Masz {n}',
@@ -533,7 +534,7 @@ ui:{locked:'gesperrt',time:'Zeit',enemies:'Gegner',kills:'Besiegt',tagline:'Übe
   hint:'Wische mit dem Finger über den Bildschirm, um dich zu bewegen. Du greifst automatisch an. Am Computer: WASD oder Pfeiltasten.',lvlTitle:'Stufenaufstieg!',lvlSub:'Wähle eine Kraft',pause:'Pause',yourPowers:'Deine Kräfte',resume:'Weiter',settings:'Einstellungen',endRun:'Spiel beenden',
   statTime:'Zeit',statLvl:'Stufe',statKills:'Besiegt',amberEarned:'Bernstein erhalten',again:'Nochmal',powerUpgrades:'Kraft-Upgrades',menu:'Menü',chest:'Truhe!',royalChest:'Königliche Truhe!',great:'Super!',
   questsTitle:'Aufgaben',daily:'Tagesaufgaben',dailyNew:'neu um Mitternacht',achievements:'Erfolge',cloaks:'Umhänge',cloaksFor:'für Erfolge',back:'Zurück',
-  sound:'Ton',soundD:'Soundeffekte im Spiel.',joystick:'Joystick',joyFloat:'Schwebend',joyStatic:'Fest',joyFloatD:'Der Joystick erscheint dort, wo du den Bildschirm berührst.',joyStaticD:'Der feste Joystick sitzt immer unten am Bildschirm. Greif ihn mit dem Daumen.',
+  sound:'Ton',soundD:'Soundeffekte im Spiel.',music:'Musik',musicD:'Ruhige Hintergrundmusik.',joystick:'Joystick',joyFloat:'Schwebend',joyStatic:'Fest',joyFloatD:'Der Joystick erscheint dort, wo du den Bildschirm berührst.',joyStaticD:'Der feste Joystick sitzt immer unten am Bildschirm. Greif ihn mit dem Daumen.',
   dmgNums:'Schadenszahlen',dmgNumsD:'Zeigt über den Gegnern, wie viel Schaden deine Kräfte verursachen.',language:'Sprache',done:'Fertig',
   shopTitle:'Upgrades',shopSub:'Upgrades sind dauerhaft und wirken in jedem Spiel, in dem du die jeweilige Kraft bekommst. Bernstein erhältst du jede Nacht.',refund:'Ausgegebenen Bernstein zurückholen',refundSure:'Sicher? Tippe noch einmal, um alles zurückzuholen',
   might:'Stärke',tempo:'Tempo',dmgLine:'Schaden +{v}%',maxed:'Max.',buyFor:'{t}: kaufen für {c}',tagNew:'Neu',tagAw:'Erwachen',tagEvo:'Evolution',tagInf:'Ohne Limit',have:'Schon {n}×',
@@ -579,7 +580,7 @@ ui:{locked:'bloqueado',time:'Tiempo',enemies:'Enemigos',kills:'Derrotados',tagli
   hint:'Desliza el dedo por la pantalla para moverte. Atacas automáticamente. En el ordenador: WASD o flechas.',lvlTitle:'¡Subes de nivel!',lvlSub:'Elige un poder',pause:'Pausa',yourPowers:'Tus poderes',resume:'Continuar',settings:'Ajustes',endRun:'Terminar partida',
   statTime:'Tiempo',statLvl:'Nivel',statKills:'Derrotados',amberEarned:'Ámbar obtenido',again:'Otra vez',powerUpgrades:'Mejoras de poderes',menu:'Menú',chest:'¡Cofre!',royalChest:'¡Cofre real!',great:'¡Genial!',
   questsTitle:'Misiones',daily:'Misiones diarias',dailyNew:'nuevas a medianoche',achievements:'Logros',cloaks:'Capas',cloaksFor:'por logros',back:'Volver',
-  sound:'Sonido',soundD:'Efectos de sonido del juego.',joystick:'Joystick',joyFloat:'Flotante',joyStatic:'Fijo',joyFloatD:'El joystick aparece donde tocas la pantalla.',joyStaticD:'El joystick fijo está siempre en la parte inferior de la pantalla. Agárralo con el pulgar.',
+  sound:'Sonido',soundD:'Efectos de sonido del juego.',music:'Música',musicD:'Música de fondo tranquila.',joystick:'Joystick',joyFloat:'Flotante',joyStatic:'Fijo',joyFloatD:'El joystick aparece donde tocas la pantalla.',joyStaticD:'El joystick fijo está siempre en la parte inferior de la pantalla. Agárralo con el pulgar.',
   dmgNums:'Números de daño',dmgNumsD:'Muestra sobre los enemigos cuánto daño hacen tus poderes.',language:'Idioma',done:'Listo',
   shopTitle:'Mejoras',shopSub:'Las mejoras son permanentes y funcionan en cada partida en la que consigas ese poder. Ganas ámbar cada noche.',refund:'Recuperar el ámbar gastado',refundSure:'¿Seguro? Toca otra vez para recuperarlo todo',
   might:'Fuerza',tempo:'Ritmo',dmgLine:'Daño +{v}%',maxed:'Máx.',buyFor:'{t}: comprar por {c}',tagNew:'Nuevo',tagAw:'Despertar',tagEvo:'Evolución',tagInf:'Sin límite',have:'Tienes {n}',
@@ -624,7 +625,7 @@ ui:{locked:'verrouillé',time:'Temps',enemies:'Ennemis',kills:'Vaincus',tagline:
   hint:'Fais glisser ton doigt sur l’écran pour te déplacer. Tu attaques automatiquement. Sur ordinateur : WASD ou flèches.',lvlTitle:'Niveau supérieur !',lvlSub:'Choisis un pouvoir',pause:'Pause',yourPowers:'Tes pouvoirs',resume:'Reprendre',settings:'Paramètres',endRun:'Terminer la partie',
   statTime:'Temps',statLvl:'Niveau',statKills:'Vaincus',amberEarned:'Ambre gagnée',again:'Rejouer',powerUpgrades:'Améliorations',menu:'Menu',chest:'Coffre !',royalChest:'Coffre royal !',great:'Super !',
   questsTitle:'Quêtes',daily:'Quêtes du jour',dailyNew:'nouvelles à minuit',achievements:'Succès',cloaks:'Capes',cloaksFor:'grâce aux succès',back:'Retour',
-  sound:'Son',soundD:'Effets sonores du jeu.',joystick:'Joystick',joyFloat:'Flottant',joyStatic:'Fixe',joyFloatD:'Le joystick apparaît là où tu touches l’écran.',joyStaticD:'Le joystick fixe est toujours en bas de l’écran. Attrape-le avec ton pouce.',
+  sound:'Son',soundD:'Effets sonores du jeu.',music:'Musique',musicD:'Musique de fond apaisante.',joystick:'Joystick',joyFloat:'Flottant',joyStatic:'Fixe',joyFloatD:'Le joystick apparaît là où tu touches l’écran.',joyStaticD:'Le joystick fixe est toujours en bas de l’écran. Attrape-le avec ton pouce.',
   dmgNums:'Chiffres de dégâts',dmgNumsD:'Affiche au-dessus des ennemis les dégâts infligés par tes pouvoirs.',language:'Langue',done:'Terminé',
   shopTitle:'Améliorations',shopSub:'Les améliorations sont permanentes et s’appliquent à chaque partie où tu obtiens ce pouvoir. Tu gagnes de l’ambre chaque nuit.',refund:'Récupérer l’ambre dépensée',refundSure:'Tu es sûr ? Touche encore pour tout récupérer',
   might:'Force',tempo:'Cadence',dmgLine:'Dégâts +{v} %',maxed:'Max',buyFor:'{t} : acheter pour {c}',tagNew:'Nouveau',tagAw:'Éveil',tagEvo:'Évolution',tagInf:'Sans limite',have:'Déjà {n}',
@@ -670,7 +671,7 @@ ui:{locked:'bloccato',time:'Tempo',enemies:'Nemici',kills:'Sconfitti',tagline:'S
   hint:'Trascina il dito sullo schermo per muoverti. Attacchi da solo. Al computer: WASD o frecce.',lvlTitle:'Livello superiore!',lvlSub:'Scegli un potere',pause:'Pausa',yourPowers:'I tuoi poteri',resume:'Riprendi',settings:'Impostazioni',endRun:'Termina partita',
   statTime:'Tempo',statLvl:'Livello',statKills:'Sconfitti',amberEarned:'Ambra ottenuta',again:'Ancora',powerUpgrades:'Potenziamenti',menu:'Menu',chest:'Forziere!',royalChest:'Forziere reale!',great:'Grande!',
   questsTitle:'Missioni',daily:'Missioni del giorno',dailyNew:'nuove a mezzanotte',achievements:'Obiettivi',cloaks:'Mantelli',cloaksFor:'con gli obiettivi',back:'Indietro',
-  sound:'Suono',soundD:'Effetti sonori del gioco.',joystick:'Joystick',joyFloat:'Mobile',joyStatic:'Fisso',joyFloatD:'Il joystick appare dove tocchi lo schermo.',joyStaticD:'Il joystick fisso è sempre in fondo allo schermo. Afferralo con il pollice.',
+  sound:'Suono',soundD:'Effetti sonori del gioco.',music:'Musica',musicD:'Musica di sottofondo rilassante.',joystick:'Joystick',joyFloat:'Mobile',joyStatic:'Fisso',joyFloatD:'Il joystick appare dove tocchi lo schermo.',joyStaticD:'Il joystick fisso è sempre in fondo allo schermo. Afferralo con il pollice.',
   dmgNums:'Numeri dei danni',dmgNumsD:'Mostra sopra i nemici quanti danni infliggono i tuoi poteri.',language:'Lingua',done:'Fatto',
   shopTitle:'Potenziamenti',shopSub:'I potenziamenti sono permanenti e valgono in ogni partita in cui ottieni quel potere. Guadagni ambra ogni notte.',refund:'Recupera l’ambra spesa',refundSure:'Sicuro? Tocca di nuovo per recuperare tutto',
   might:'Forza',tempo:'Ritmo',dmgLine:'Danni +{v}%',maxed:'Max',buyFor:'{t}: compra per {c}',tagNew:'Nuovo',tagAw:'Risveglio',tagEvo:'Evoluzione',tagInf:'Senza limiti',have:'Già {n}',
@@ -715,7 +716,7 @@ ui:{locked:'bloqueado',time:'Tempo',enemies:'Inimigos',kills:'Derrotados',taglin
   hint:'Deslize o dedo pela tela para se mover. Você ataca automaticamente. No computador: WASD ou setas.',lvlTitle:'Subiu de nível!',lvlSub:'Escolha um poder',pause:'Pausa',yourPowers:'Seus poderes',resume:'Continuar',settings:'Configurações',endRun:'Encerrar partida',
   statTime:'Tempo',statLvl:'Nível',statKills:'Derrotados',amberEarned:'Âmbar obtido',again:'Jogar de novo',powerUpgrades:'Melhorias de poderes',menu:'Menu',chest:'Baú!',royalChest:'Baú real!',great:'Demais!',
   questsTitle:'Missões',daily:'Missões do dia',dailyNew:'novas à meia-noite',achievements:'Conquistas',cloaks:'Capas',cloaksFor:'por conquistas',back:'Voltar',
-  sound:'Som',soundD:'Efeitos sonoros do jogo.',joystick:'Joystick',joyFloat:'Flutuante',joyStatic:'Fixo',joyFloatD:'O joystick aparece onde você toca na tela.',joyStaticD:'O joystick fixo fica sempre na parte de baixo da tela. Pegue-o com o polegar.',
+  sound:'Som',soundD:'Efeitos sonoros do jogo.',music:'Música',musicD:'Música de fundo tranquila.',joystick:'Joystick',joyFloat:'Flutuante',joyStatic:'Fixo',joyFloatD:'O joystick aparece onde você toca na tela.',joyStaticD:'O joystick fixo fica sempre na parte de baixo da tela. Pegue-o com o polegar.',
   dmgNums:'Números de dano',dmgNumsD:'Mostra acima dos inimigos quanto dano seus poderes causam.',language:'Idioma',done:'Pronto',
   shopTitle:'Melhorias',shopSub:'As melhorias são permanentes e valem em toda partida em que você conseguir aquele poder. Você ganha âmbar toda noite.',refund:'Recuperar o âmbar gasto',refundSure:'Tem certeza? Toque de novo para recuperar tudo',
   might:'Força',tempo:'Ritmo',dmgLine:'Dano +{v}%',maxed:'Máx.',buyFor:'{t}: comprar por {c}',tagNew:'Novo',tagAw:'Despertar',tagEvo:'Evolução',tagInf:'Sem limite',have:'Você tem {n}',
@@ -761,7 +762,7 @@ ui:{locked:'заблокирован',time:'Время',enemies:'Враги',kil
   hint:'Води пальцем по экрану, чтобы двигаться. Атаки происходят сами. На компьютере: WASD или стрелки.',lvlTitle:'Новый уровень!',lvlSub:'Выбери одну силу',pause:'Пауза',yourPowers:'Твои силы',resume:'Продолжить',settings:'Настройки',endRun:'Завершить игру',
   statTime:'Время',statLvl:'Уровень',statKills:'Побеждено',amberEarned:'Получено янтаря',again:'Ещё раз',powerUpgrades:'Улучшения сил',menu:'Меню',chest:'Сундук!',royalChest:'Королевский сундук!',great:'Супер!',
   questsTitle:'Задания',daily:'Задания дня',dailyNew:'новые в полночь',achievements:'Достижения',cloaks:'Плащи',cloaksFor:'за достижения',back:'Назад',
-  sound:'Звук',soundD:'Звуковые эффекты в игре.',joystick:'Джойстик',joyFloat:'Плавающий',joyStatic:'Неподвижный',joyFloatD:'Джойстик появляется там, где ты касаешься экрана.',joyStaticD:'Неподвижный джойстик всегда внизу экрана. Хватай его большим пальцем.',
+  sound:'Звук',soundD:'Звуковые эффекты в игре.',music:'Музыка',musicD:'Спокойная фоновая музыка.',joystick:'Джойстик',joyFloat:'Плавающий',joyStatic:'Неподвижный',joyFloatD:'Джойстик появляется там, где ты касаешься экрана.',joyStaticD:'Неподвижный джойстик всегда внизу экрана. Хватай его большим пальцем.',
   dmgNums:'Числа урона',dmgNumsD:'Показывать над врагами, сколько урона наносят силы.',language:'Язык',done:'Готово',
   shopTitle:'Улучшения',shopSub:'Улучшения постоянные и действуют в каждой игре, где ты получишь эту силу. Янтарь дают за каждую ночь.',refund:'Вернуть потраченный янтарь',refundSure:'Точно? Нажми ещё раз, чтобы вернуть всё',
   might:'Мощь',tempo:'Темп',dmgLine:'Урон +{v}%',maxed:'Макс.',buyFor:'{t}: купить за {c}',tagNew:'Новая',tagAw:'Пробуждение',tagEvo:'Эволюция',tagInf:'Без лимита',have:'Есть {n}',
@@ -956,10 +957,10 @@ function daily(){if(SAVE.daily.date!==today())SAVE.daily={date:today(),done:[0,0
 function cloakOk(c){return !c.a||!!SAVE.ach[c.a];}
 function cloakCol(){const c=CLK.find(c=>c.id===SAVE.cloak);return(c&&cloakOk(c)?c:CLK[0]).c;}
 function blankMeta(){const m={};for(const k of POW)m[k]={d:0,c:0,s:0};return m;}
-function blankSave(){return{ts:0,amber:0,spent:0,runs:0,mute:false,lang:'en',joy:'float',dmgNum:true,best:null,meta:blankMeta(),ach:{},daily:{date:'',done:[0,0,0],sum:{chests:0,elites:0,golden:0}},cloak:'lazur',stats:{chests:0},bk:{}};}
+function blankSave(){return{ts:0,amber:0,spent:0,runs:0,mute:false,music:true,lang:'en',joy:'float',dmgNum:true,best:null,meta:blankMeta(),ach:{},daily:{date:'',done:[0,0,0],sum:{chests:0,elites:0,golden:0}},cloak:'lazur',stats:{chests:0},bk:{}};}
 function sanitize(d){const s=blankSave();if(!d||typeof d!=='object')return s;
   const num=(v,lo,hi)=>{v=Math.floor(Number(v));return Number.isFinite(v)?Math.max(lo,Math.min(hi,v)):lo;};
-  s.ts=num(d.ts,0,1e15);s.amber=num(d.amber,0,1e7);s.spent=num(d.spent,0,1e7);s.runs=num(d.runs,0,1e7);s.mute=!!d.mute;s.joy=d.joy==='static'?'static':'float';s.lang=typeof d.lang==='string'&&LANGS[d.lang]?d.lang:'en';s.dmgNum=d.dmgNum!==false;
+  s.ts=num(d.ts,0,1e15);s.amber=num(d.amber,0,1e7);s.spent=num(d.spent,0,1e7);s.runs=num(d.runs,0,1e7);s.mute=!!d.mute;s.music=d.music!==false;s.joy=d.joy==='static'?'static':'float';s.lang=typeof d.lang==='string'&&LANGS[d.lang]?d.lang:'en';s.dmgNum=d.dmgNum!==false;
   if(d.best&&typeof d.best==='object'){const t=num(d.best.t,0,1e6),k=num(d.best.k,0,1e7);s.best={t,k,sc:t*1000+k};}
   const m=d.meta&&typeof d.meta==='object'?d.meta:{};
   for(const k of POW){const r=m[k]&&typeof m[k]==='object'?m[k]:{};s.meta[k]={d:num(r.d,0,5),c:num(r.c,0,5),s:num(r.s,0,tmax(k,'s'))};}
@@ -987,7 +988,7 @@ function newRun(demo){const up={iskra:1},meta=demo?blankMeta():JSON.parse(JSON.s
 
 /* ---------- sound ---------- */
 let ac=null;const lastS={};
-function au(){try{if(!ac)ac=new(window.AudioContext||window.webkitAudioContext)();if(ac.state==='suspended')ac.resume();}catch(e){ac=null;}}
+function au(){try{if(!ac)ac=new(window.AudioContext||window.webkitAudioContext)();if(ac.state==='suspended')ac.resume();}catch(e){ac=null;}musicSync();}
 function tone(f,d,ty,v,sl,dl){const t=ac.currentTime+(dl||0),o=ac.createOscillator(),g=ac.createGain();o.type=ty;o.frequency.setValueAtTime(f,t);if(sl)o.frequency.exponentialRampToValueAtTime(Math.max(40,f*sl),t+d);g.gain.setValueAtTime(v,t);g.gain.exponentialRampToValueAtTime(.0001,t+d);o.connect(g);g.connect(ac.destination);o.start(t);o.stop(t+d+.03);}
 const SFX={shot:[70,()=>tone(900,.06,'triangle',.018,1.5)],gem:[35,()=>tone(1100+Math.random()*400,.07,'sine',.035,1.4)],pop:[45,()=>tone(240,.09,'square',.014,.5)],hurt:[150,()=>tone(150,.22,'sawtooth',.05,.45)],nova:[200,()=>tone(280,.4,'sine',.07,2.4)],zap:[120,()=>tone(1600,.14,'sawtooth',.022,.25)],heal:[100,()=>tone(620,.25,'sine',.05,1.6)],lvl:[300,()=>[523,659,784,1047].forEach((f,i)=>tone(f,.16,'triangle',.05,0,i*.07))],die:[500,()=>tone(330,.9,'triangle',.07,.25)],win:[500,()=>[392,523,659,784,1047].forEach((f,i)=>tone(f,.3,'triangle',.05,0,i*.12))],
   beam:[300,()=>{tone(440,.7,'sine',.045,1.7);tone(880,.5,'sine',.015,1.3,.05);}],owl:[200,()=>tone(620,.14,'triangle',.03,.55)],vine:[250,()=>tone(160,.2,'triangle',.045,1.9)],
@@ -995,6 +996,48 @@ const SFX={shot:[70,()=>tone(900,.06,'triangle',.018,1.5)],gem:[35,()=>tone(1100
   chest:[300,()=>[392,523,659,880,1175].forEach((f,i)=>tone(f,.18,'triangle',.05,0,i*.08))],goal:[400,()=>{tone(659,.14,'triangle',.05);tone(988,.25,'triangle',.05,1,.1);}],
   buy:[60,()=>{tone(784,.1,'triangle',.05,1.2);tone(1175,.16,'triangle',.04,1.2,.06);}]};
 function sfx(k,ui){if(SAVE.mute||!ac||(!ui&&(!S||S.demo)))return;const now=performance.now(),s=SFX[k];if(now-(lastS[k]||0)<s[0])return;lastS[k]=now;try{s[1]();}catch(e){}}
+/* calm night music, composed live: a slow chord loop with a soft pad, a low bass and a music-box melody
+   wandering the D minor pentatonic scale, with echo and a generated hall reverb. No audio files needed. */
+const MUS={on:false,out:null,rv:null,dl:null,timer:0,next:0,step:0,mel:4,seed:7};
+const MBEAT=60/66,M8=MBEAT/2;
+const PROG=[[50,[53,57,60,64]],[46,[53,57,58,62]],[53,[53,57,60,64]],[48,[55,60,62,64]],
+            [43,[53,57,58,62]],[50,[53,57,60,62]],[46,[50,53,57,58]],[48,[52,55,57,60]]];
+const MEL=[62,65,67,69,72,74,77,79,81];
+const mf=m=>440*Math.pow(2,(m-69)/12);
+function mrand(){MUS.seed=(MUS.seed*16807)%2147483647;return(MUS.seed-1)/2147483646;}
+function musNodes(){if(MUS.out&&MUS.out.context===ac)return;const o=ac.createGain();o.gain.value=0;o.connect(ac.destination);
+  const len=Math.floor(ac.sampleRate*3),ir=ac.createBuffer(2,len,ac.sampleRate);
+  for(let c=0;c<2;c++){const d=ir.getChannelData(c);for(let i=0;i<len;i++)d[i]=(Math.random()*2-1)*Math.pow(1-i/len,3.2);}
+  const rv=ac.createConvolver();rv.buffer=ir;const rg=ac.createGain();rg.gain.value=.5;rv.connect(rg);rg.connect(o);
+  const dl=ac.createDelay(2);dl.delayTime.value=MBEAT*.75;const fb=ac.createGain();fb.gain.value=.3;const lp=ac.createBiquadFilter();lp.type='lowpass';lp.frequency.value=2200;
+  dl.connect(lp);lp.connect(fb);fb.connect(dl);const dg=ac.createGain();dg.gain.value=.35;lp.connect(dg);dg.connect(o);dg.connect(rv);
+  MUS.out=o;MUS.rv=rv;MUS.dl=dl;}
+function mPad(t,notes,len){const f=ac.createBiquadFilter();f.type='lowpass';f.Q.value=.3;f.frequency.setValueAtTime(650,t);f.frequency.linearRampToValueAtTime(1150,t+len*.5);f.frequency.linearRampToValueAtTime(650,t+len+2.5);
+  const g=ac.createGain();g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.05,t+2.4);g.gain.setValueAtTime(.05,t+len);g.gain.linearRampToValueAtTime(0,t+len+2.6);
+  f.connect(g);g.connect(MUS.out);g.connect(MUS.rv);
+  for(const m of notes)for(const dt of[-7,7]){const o=ac.createOscillator(),og=ac.createGain();o.type='triangle';o.frequency.value=mf(m);o.detune.value=dt;og.gain.value=.13;o.connect(og);og.connect(f);o.start(t);o.stop(t+len+2.8);}}
+function mBass(t,m,len){const o=ac.createOscillator(),o2=ac.createOscillator(),g=ac.createGain(),g2=ac.createGain();o.type='sine';o2.type='triangle';o.frequency.value=o2.frequency.value=mf(m);g2.gain.value=.35;
+  g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.07,t+.08);g.gain.exponentialRampToValueAtTime(.03,t+len*.6);g.gain.linearRampToValueAtTime(0,t+len);
+  o.connect(g);o2.connect(g2);g2.connect(g);g.connect(MUS.out);o.start(t);o2.start(t);o.stop(t+len+.05);o2.stop(t+len+.05);}
+function mPluck(t,m,v,len){const o=ac.createOscillator(),o2=ac.createOscillator(),g=ac.createGain(),g2=ac.createGain();o.type=o2.type='sine';o.frequency.value=mf(m);o2.frequency.value=mf(m)*3.01;
+  g2.gain.setValueAtTime(.25,t);g2.gain.exponentialRampToValueAtTime(.001,t+.25);
+  g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(v,t+.006);g.gain.exponentialRampToValueAtTime(.0005,t+len);
+  o.connect(g);o2.connect(g2);g2.connect(g);g.connect(MUS.out);g.connect(MUS.rv);g.connect(MUS.dl);o.start(t);o2.start(t);o.stop(t+len+.05);o2.stop(t+len+.05);}
+function musTick(until){if(!MUS.on||!ac)return;const ahead=until||ac.currentTime+.6;
+  while(MUS.next<ahead){const s=MUS.step,t=MUS.next,[bm,pad]=PROG[Math.floor(s/16)%PROG.length],bar=Math.floor(s/8);
+    if(s%16===0)mPad(t,pad,M8*16);
+    if(s%8===0)mBass(t,bm,MBEAT*3.6);
+    const p=(s%4===0?.55:s%2===0?.32:.16)*(bar%4===3?.25:1);
+    if(mrand()<p){const r=mrand()+(MUS.mel>5?-.12:MUS.mel<3?.12:0);
+      MUS.mel=Math.max(0,Math.min(MEL.length-1,MUS.mel+(r<.15?-2:r<.42?-1:r<.58?0:r<.85?1:2)));
+      if(s%4===0){const pcs=[bm,...pad].map(n=>n%12);if(!pcs.includes(MEL[MUS.mel]%12))MUS.mel=MUS.mel+1<MEL.length&&pcs.includes(MEL[MUS.mel+1]%12)?MUS.mel+1:Math.max(0,MUS.mel-1);}
+      mPluck(t,MEL[MUS.mel],.05+mrand()*.025,1.9);}
+    if(mrand()<.03)mPluck(t+M8*.5,MEL[6+Math.floor(mrand()*3)]+12,.012,2.6);
+    MUS.step++;MUS.next+=M8;}}
+function musicSync(){const want=!!(SAVE.music&&ac&&!document.hidden);
+  if(want&&!MUS.on){try{musNodes();MUS.on=true;MUS.step-=MUS.step%16;MUS.next=ac.currentTime+.15;const g=MUS.out.gain,n=ac.currentTime;g.cancelScheduledValues(n);g.setValueAtTime(g.value,n);g.linearRampToValueAtTime(.5,n+3);
+    clearInterval(MUS.timer);MUS.timer=setInterval(()=>musTick(),120);musTick();}catch(e){MUS.on=false;}}
+  else if(!want&&MUS.on){MUS.on=false;clearInterval(MUS.timer);if(MUS.out){const g=MUS.out.gain,n=ac.currentTime;g.cancelScheduledValues(n);g.setValueAtTime(g.value,n);g.linearRampToValueAtTime(0,n+.8);}}}
 
 /* ---------- world helpers ---------- */
 const G=new Map(),GS=64;
@@ -1066,7 +1109,8 @@ addEventListener('keydown',e=>{keys[e.code]=1;if(e.code==='Escape'||e.code==='Ke
   if((e.code==='Enter'||e.code==='Space')&&mode==='menu'&&!$('menu').hidden&&!(e.target&&e.target.closest&&e.target.closest('button'))){e.preventDefault();start();}});
 addEventListener('keyup',e=>{keys[e.code]=0;});
 addEventListener('blur',()=>{for(const k in keys)keys[k]=0;});
-document.addEventListener('visibilitychange',()=>{if(document.hidden&&mode==='play')pause();});
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&mode==='play')pause();if(ac){try{(document.hidden?ac.suspend():ac.resume()).catch(()=>{});}catch(e){}}musicSync();});
+for(const ev of['pointerup','touchend'])addEventListener(ev,()=>{if(!ac||ac.state!=='running'||(SAVE.music&&!MUS.on))au();},{passive:true});
 
 /* ---------- update ---------- */
 function update(dt){
@@ -1381,7 +1425,7 @@ function choose(k){if(mode!=='lvl')return;applyPick(k);
 function renderBuild(){$('build').innerHTML=Object.keys(S.up).filter(k=>(UP[k]||EVO[k])&&S.up[k]).map(k=>`<span class="bi"><span class="tile">${icon(k,22)}</span>${EVO[k]?EVO[k].n+' '+TX.ui.evoSuffix:S.up[k]>5?AWK[k].n+' ★':UP[k].n+' '+(S.up[k]|0)}</span>`).join('');}
 function sndLabel(){renderSettings();}
 let setFrom='menu';
-function renderSettings(){const st=SAVE.joy==='static';$('s_snd').setAttribute('aria-checked',String(!SAVE.mute));$('s_dmg').setAttribute('aria-checked',String(!!SAVE.dmgNum));
+function renderSettings(){const st=SAVE.joy==='static';$('s_snd').setAttribute('aria-checked',String(!SAVE.mute));$('s_mus').setAttribute('aria-checked',String(!!SAVE.music));$('s_dmg').setAttribute('aria-checked',String(!!SAVE.dmgNum));
   $('s_jf').setAttribute('aria-checked',String(!st));$('s_js').setAttribute('aria-checked',String(st));
   $('s_joyd').textContent=st?TX.ui.joyStaticD:TX.ui.joyFloatD;document.body.classList.toggle('jstatic',st);}
 function applyLang(code){TX=LANGS[code]||LANGS.en;document.documentElement.lang=LANGS[code]?code:'en';
@@ -1466,6 +1510,7 @@ $('splay').onclick=start;$('mshop').onclick=()=>openShop('menu');$('eshop').oncl
 $('play').onclick=start;$('again').onclick=start;$('tomenu').onclick=toMenu;$('quit').onclick=()=>{if(mode==='pause')showEnd(true);};
 $('bp').onclick=pause;$('resume').onclick=resume;
 $('s_snd').onclick=()=>{SAVE.mute=!SAVE.mute;persist();renderSettings();if(!SAVE.mute){au();sfx('buy',1);}};
+$('s_mus').onclick=()=>{SAVE.music=!SAVE.music;persist();renderSettings();au();musicSync();};
 $('s_dmg').onclick=()=>{SAVE.dmgNum=!SAVE.dmgNum;persist();renderSettings();};
 $('s_jf').onclick=()=>{SAVE.joy='float';persist();renderSettings();};
 $('s_js').onclick=()=>{SAVE.joy='static';persist();renderSettings();};
@@ -1478,7 +1523,7 @@ $('opts').addEventListener('click',e=>{const b=e.target.closest('.opt');if(b)cho
 (async()=>{try{const c=window.claude;if(!c||typeof c.use!=='function')return;
   const [db,user]=await Promise.all([c.use('db'),c.use('user')]);if(!db||!user)return;
   const id=await user.id();if(!id)return;const ref=db.doc('data/users/'+id+'/save'),snap=await ref.get();cloud=ref;
-  if(snap.exists){const r=sanitize(snap.data());if(r.ts>SAVE.ts){SAVE=r;store.set('swietlik-save',SAVE);applyLang(SAVE.lang);renderSettings();if(mode==='menu')menuRec();if(!$('shop').hidden)renderShop();else chips();return;}}
+  if(snap.exists){const r=sanitize(snap.data());if(r.ts>SAVE.ts){SAVE=r;store.set('swietlik-save',SAVE);applyLang(SAVE.lang);renderSettings();musicSync();if(mode==='menu')menuRec();if(!$('shop').hidden)renderShop();else chips();return;}}
   if(SAVE.ts>0&&(!snap.exists||sanitize(snap.data()).ts<SAVE.ts))cloudPush();}catch(e){}})();
 
 /* ---------- loop & boot ---------- */
@@ -1488,7 +1533,7 @@ function frame(now){let dt=(now-last)/1000;last=now;if(!(dt>0))dt=0;dt=Math.min(
   render();hudUpd();requestAnimationFrame(frame);}
 const hot=window.claude&&window.claude.hot;
 try{if(hot&&hot.snapshot)hot.snapshot(()=>({run:(mode==='play'||mode==='lvl'||mode==='pause')&&S&&!S.demo&&!S.over?S:null}));}catch(e){}
-function boot(d){d=d||{};resize();applyLang(SAVE.lang);renderSettings();
+function boot(d){d=d||{};resize();applyLang(SAVE.lang);renderSettings();musicSync();
   if(d.run&&d.run.p&&Array.isArray(d.run.en)){S=d.run;
     for(const k of ['owls','beams','patch','orb','pr','gem','fx','txt','clouds','balls','mets','wisps'])if(!Array.isArray(S[k]))S[k]=[];
     S.fx=S.fx.filter(f=>f.t!=='zap');S.meta=S.meta||JSON.parse(JSON.stringify(SAVE.meta));
