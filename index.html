@@ -440,7 +440,7 @@ const BOSSES=['krol','pajak','dab','wilk'];
 /* ---------- languages: every text the player sees comes from here ---------- */
 const LANGS={
 en:{name:'English',title:'Little Monk: Survive the Night',dec:'.',
-ui:{streakLost:'Streak lost',locked:'locked',time:'Time',enemies:'Enemies',kills:'Defeated',tagline:'Survive as long as you can in the forest glade. Every minute the night gets more dangerous.',play:'Play',upgrades:'Upgrades',quests:'Quests',
+ui:{startTitle:'Choose your starting power',startSub:'You’ll get more powers as you level up.',streakLost:'Streak lost',locked:'locked',time:'Time',enemies:'Enemies',kills:'Defeated',tagline:'Survive as long as you can in the forest glade. Every minute the night gets more dangerous.',play:'Play',upgrades:'Upgrades',quests:'Quests',
   hint:'Drag your finger across the screen to move. You attack automatically. On a computer: WASD or arrow keys.',lvlTitle:'Level up!',lvlSub:'Choose one power',pause:'Paused',yourPowers:'Your powers',resume:'Resume',settings:'Settings',endRun:'End run',
   statTime:'Time',statLvl:'Level',statKills:'Defeated',amberEarned:'Amber earned',again:'Play again',powerUpgrades:'Power upgrades',menu:'Menu',chest:'Chest!',royalChest:'Royal chest!',great:'Great!',
   questsTitle:'Quests',daily:'Daily quests',dailyNew:'new at midnight',achievements:'Achievements',cloaks:'Cloaks',cloaksFor:'earned with achievements',back:'Back',
@@ -486,7 +486,7 @@ ev:{bats:'The bats are waking up',ghosts:'Ghosts are circling the glade',shrooms
 fn:{come:n=>`${n} is coming!`,back:n=>`${n} returns, stronger!`,down:n=>`${n} defeated!`,survived:t=>`You survived ${t}. `,rec:(t,k)=>`${t}, defeated: ${k}`}},
 
 pl:{name:'Polski',title:'Little Monk: Survive the Night',dec:',',
-ui:{streakLost:'Seria przerwana',locked:'zablokowany',time:'Czas',enemies:'Wrogowie',kills:'Pokonani',tagline:'Przetrwaj jak najdłużej na leśnej polanie. Z każdą minutą noc robi się groźniejsza.',play:'Graj',upgrades:'Ulepszenia',quests:'Zadania',
+ui:{startTitle:'Wybierz moc startową',startSub:'Kolejne moce zdobędziesz z nowymi poziomami.',streakLost:'Seria przerwana',locked:'zablokowany',time:'Czas',enemies:'Wrogowie',kills:'Pokonani',tagline:'Przetrwaj jak najdłużej na leśnej polanie. Z każdą minutą noc robi się groźniejsza.',play:'Graj',upgrades:'Ulepszenia',quests:'Zadania',
   hint:'Przesuwaj palcem po ekranie, żeby chodzić. Atakujesz sam. Na komputerze: WASD lub strzałki.',lvlTitle:'Nowy poziom!',lvlSub:'Wybierz jedną moc',pause:'Pauza',yourPowers:'Twoje moce',resume:'Wznów',settings:'Ustawienia',endRun:'Zakończ grę',
   statTime:'Czas',statLvl:'Poziom',statKills:'Pokonani',amberEarned:'Zdobyty bursztyn',again:'Jeszcze raz',powerUpgrades:'Ulepszenia mocy',menu:'Menu',chest:'Skrzynia!',royalChest:'Królewska skrzynia!',great:'Super!',
   questsTitle:'Zadania',daily:'Zadania dnia',dailyNew:'nowe o północy',achievements:'Osiągnięcia',cloaks:'Płaszcze',cloaksFor:'za osiągnięcia',back:'Wróć',
@@ -531,7 +531,7 @@ ev:{bats:'Nietoperze się budzą',ghosts:'Duchy krążą po polanie',shrooms:'Gr
   goldIn:'Złoty szlam! Złap go, zanim ucieknie',goldOk:'Złoty szlam złapany!',goldOut:'Złoty szlam uciekł',moon:'Pełnia! Wrogowie zamarli',lamp:'Wielka latarnia przyciąga kryształki',dawn:'Promień świtu!',start:'Przetrwaj jak najdłużej!',rec:'Nowy rekord czasu!',streak:n=>`Seria ${n}!`},
 fn:{come:n=>`${n} nadchodzi!`,back:(n,f)=>`${n} wraca, ${f?'silniejsza':'silniejszy'}!`,down:(n,f)=>`${n} ${f?'pokonana':'pokonany'}!`,survived:t=>`Przetrwałeś ${t}. `,rec:(t,k)=>`${t}, pokonani: ${k}`}},
 de:{name:'Deutsch',title:'Little Monk: Survive the Night',dec:',',
-ui:{streakLost:'Serie verloren',locked:'gesperrt',time:'Zeit',enemies:'Gegner',kills:'Besiegt',tagline:'Überlebe so lange wie möglich auf der Waldlichtung. Mit jeder Minute wird die Nacht gefährlicher.',play:'Spielen',upgrades:'Upgrades',quests:'Aufgaben',
+ui:{startTitle:'Wähle deine Startkraft',startSub:'Weitere Kräfte bekommst du beim Aufsteigen.',streakLost:'Serie verloren',locked:'gesperrt',time:'Zeit',enemies:'Gegner',kills:'Besiegt',tagline:'Überlebe so lange wie möglich auf der Waldlichtung. Mit jeder Minute wird die Nacht gefährlicher.',play:'Spielen',upgrades:'Upgrades',quests:'Aufgaben',
   hint:'Wische mit dem Finger über den Bildschirm, um dich zu bewegen. Du greifst automatisch an. Am Computer: WASD oder Pfeiltasten.',lvlTitle:'Stufenaufstieg!',lvlSub:'Wähle eine Kraft',pause:'Pause',yourPowers:'Deine Kräfte',resume:'Weiter',settings:'Einstellungen',endRun:'Spiel beenden',
   statTime:'Zeit',statLvl:'Stufe',statKills:'Besiegt',amberEarned:'Bernstein erhalten',again:'Nochmal',powerUpgrades:'Kraft-Upgrades',menu:'Menü',chest:'Truhe!',royalChest:'Königliche Truhe!',great:'Super!',
   questsTitle:'Aufgaben',daily:'Tagesaufgaben',dailyNew:'neu um Mitternacht',achievements:'Erfolge',cloaks:'Umhänge',cloaksFor:'für Erfolge',back:'Zurück',
@@ -577,7 +577,7 @@ ev:{bats:'Die Fledermäuse erwachen',ghosts:'Geister kreisen über der Lichtung'
 fn:{come:n=>`${n} naht!`,back:n=>`${n} kehrt stärker zurück!`,down:n=>`${n} besiegt!`,survived:t=>`Du hast ${t} überlebt. `,rec:(t,k)=>`${t}, besiegt: ${k}`}},
 
 es:{name:'Español',title:'Little Monk: Survive the Night',dec:',',
-ui:{streakLost:'Racha perdida',locked:'bloqueado',time:'Tiempo',enemies:'Enemigos',kills:'Derrotados',tagline:'Sobrevive todo lo que puedas en el claro del bosque. Cada minuto la noche se vuelve más peligrosa.',play:'Jugar',upgrades:'Mejoras',quests:'Misiones',
+ui:{startTitle:'Elige tu poder inicial',startSub:'Conseguirás más poderes al subir de nivel.',streakLost:'Racha perdida',locked:'bloqueado',time:'Tiempo',enemies:'Enemigos',kills:'Derrotados',tagline:'Sobrevive todo lo que puedas en el claro del bosque. Cada minuto la noche se vuelve más peligrosa.',play:'Jugar',upgrades:'Mejoras',quests:'Misiones',
   hint:'Desliza el dedo por la pantalla para moverte. Atacas automáticamente. En el ordenador: WASD o flechas.',lvlTitle:'¡Subes de nivel!',lvlSub:'Elige un poder',pause:'Pausa',yourPowers:'Tus poderes',resume:'Continuar',settings:'Ajustes',endRun:'Terminar partida',
   statTime:'Tiempo',statLvl:'Nivel',statKills:'Derrotados',amberEarned:'Ámbar obtenido',again:'Otra vez',powerUpgrades:'Mejoras de poderes',menu:'Menú',chest:'¡Cofre!',royalChest:'¡Cofre real!',great:'¡Genial!',
   questsTitle:'Misiones',daily:'Misiones diarias',dailyNew:'nuevas a medianoche',achievements:'Logros',cloaks:'Capas',cloaksFor:'por logros',back:'Volver',
@@ -622,7 +622,7 @@ ev:{bats:'Los murciélagos despiertan',ghosts:'Los fantasmas rondan el claro',sh
   goldIn:'¡Un limo dorado! Atrápalo antes de que escape',goldOk:'¡Limo dorado atrapado!',goldOut:'El limo dorado ha escapado',moon:'¡Luna llena! Los enemigos se congelan',lamp:'El gran farol atrae todos los cristales',dawn:'¡Rayo del alba!',start:'¡Sobrevive todo lo que puedas!',rec:'¡Nuevo récord de tiempo!',streak:n=>`¡Racha de ${n}!`},
 fn:{come:n=>`¡${n} se acerca!`,back:n=>`¡${n} vuelve más fuerte!`,down:(n,f)=>`¡${n} ${f?'derrotada':'derrotado'}!`,survived:t=>`Has sobrevivido ${t}. `,rec:(t,k)=>`${t}, derrotados: ${k}`}},
 fr:{name:'Français',title:'Little Monk: Survive the Night',dec:',',
-ui:{streakLost:'Série perdue',locked:'verrouillé',time:'Temps',enemies:'Ennemis',kills:'Vaincus',tagline:'Survis le plus longtemps possible dans la clairière. Chaque minute, la nuit devient plus dangereuse.',play:'Jouer',upgrades:'Améliorations',quests:'Quêtes',
+ui:{startTitle:'Choisis ton pouvoir de départ',startSub:'Tu gagneras d’autres pouvoirs en montant de niveau.',streakLost:'Série perdue',locked:'verrouillé',time:'Temps',enemies:'Ennemis',kills:'Vaincus',tagline:'Survis le plus longtemps possible dans la clairière. Chaque minute, la nuit devient plus dangereuse.',play:'Jouer',upgrades:'Améliorations',quests:'Quêtes',
   hint:'Fais glisser ton doigt sur l’écran pour te déplacer. Tu attaques automatiquement. Sur ordinateur : WASD ou flèches.',lvlTitle:'Niveau supérieur !',lvlSub:'Choisis un pouvoir',pause:'Pause',yourPowers:'Tes pouvoirs',resume:'Reprendre',settings:'Paramètres',endRun:'Terminer la partie',
   statTime:'Temps',statLvl:'Niveau',statKills:'Vaincus',amberEarned:'Ambre gagnée',again:'Rejouer',powerUpgrades:'Améliorations',menu:'Menu',chest:'Coffre !',royalChest:'Coffre royal !',great:'Super !',
   questsTitle:'Quêtes',daily:'Quêtes du jour',dailyNew:'nouvelles à minuit',achievements:'Succès',cloaks:'Capes',cloaksFor:'grâce aux succès',back:'Retour',
@@ -668,7 +668,7 @@ ev:{bats:'Les chauves-souris se réveillent',ghosts:'Des fantômes rôdent dans 
 fn:{come:n=>`${n} arrive !`,back:(n,f)=>`${n} revient, plus ${f?'forte':'fort'} !`,down:(n,f)=>`${n} ${f?'vaincue':'vaincu'} !`,survived:t=>`Tu as survécu ${t}. `,rec:(t,k)=>`${t}, vaincus : ${k}`}},
 
 it:{name:'Italiano',title:'Little Monk: Survive the Night',dec:',',
-ui:{streakLost:'Serie persa',locked:'bloccato',time:'Tempo',enemies:'Nemici',kills:'Sconfitti',tagline:'Sopravvivi il più a lungo possibile nella radura. Ogni minuto la notte diventa più pericolosa.',play:'Gioca',upgrades:'Potenziamenti',quests:'Missioni',
+ui:{startTitle:'Scegli il tuo potere iniziale',startSub:'Otterrai altri poteri salendo di livello.',streakLost:'Serie persa',locked:'bloccato',time:'Tempo',enemies:'Nemici',kills:'Sconfitti',tagline:'Sopravvivi il più a lungo possibile nella radura. Ogni minuto la notte diventa più pericolosa.',play:'Gioca',upgrades:'Potenziamenti',quests:'Missioni',
   hint:'Trascina il dito sullo schermo per muoverti. Attacchi da solo. Al computer: WASD o frecce.',lvlTitle:'Livello superiore!',lvlSub:'Scegli un potere',pause:'Pausa',yourPowers:'I tuoi poteri',resume:'Riprendi',settings:'Impostazioni',endRun:'Termina partita',
   statTime:'Tempo',statLvl:'Livello',statKills:'Sconfitti',amberEarned:'Ambra ottenuta',again:'Ancora',powerUpgrades:'Potenziamenti',menu:'Menu',chest:'Forziere!',royalChest:'Forziere reale!',great:'Grande!',
   questsTitle:'Missioni',daily:'Missioni del giorno',dailyNew:'nuove a mezzanotte',achievements:'Obiettivi',cloaks:'Mantelli',cloaksFor:'con gli obiettivi',back:'Indietro',
@@ -713,7 +713,7 @@ ev:{bats:'I pipistrelli si svegliano',ghosts:'I fantasmi si aggirano nella radur
   goldIn:'Una melma dorata! Prendila prima che scappi',goldOk:'Melma dorata catturata!',goldOut:'La melma dorata è scappata',moon:'Luna piena! I nemici si sono congelati',lamp:'La grande lanterna attira tutti i cristalli',dawn:'Raggio dell’alba!',start:'Sopravvivi il più a lungo possibile!',rec:'Nuovo record di tempo!',streak:n=>`Serie di ${n}!`},
 fn:{come:n=>`Arriva ${n}!`,back:n=>`${n} ritorna più forte!`,down:(n,f)=>`${n} ${f?'sconfitta':'sconfitto'}!`,survived:t=>`Sei sopravvissuto ${t}. `,rec:(t,k)=>`${t}, sconfitti: ${k}`}},
 pt:{name:'Português',title:'Little Monk: Survive the Night',dec:',',
-ui:{streakLost:'Sequência perdida',locked:'bloqueado',time:'Tempo',enemies:'Inimigos',kills:'Derrotados',tagline:'Sobreviva o máximo possível na clareira da floresta. A cada minuto a noite fica mais perigosa.',play:'Jogar',upgrades:'Melhorias',quests:'Missões',
+ui:{startTitle:'Escolha seu poder inicial',startSub:'Você ganhará mais poderes ao subir de nível.',streakLost:'Sequência perdida',locked:'bloqueado',time:'Tempo',enemies:'Inimigos',kills:'Derrotados',tagline:'Sobreviva o máximo possível na clareira da floresta. A cada minuto a noite fica mais perigosa.',play:'Jogar',upgrades:'Melhorias',quests:'Missões',
   hint:'Deslize o dedo pela tela para se mover. Você ataca automaticamente. No computador: WASD ou setas.',lvlTitle:'Subiu de nível!',lvlSub:'Escolha um poder',pause:'Pausa',yourPowers:'Seus poderes',resume:'Continuar',settings:'Configurações',endRun:'Encerrar partida',
   statTime:'Tempo',statLvl:'Nível',statKills:'Derrotados',amberEarned:'Âmbar obtido',again:'Jogar de novo',powerUpgrades:'Melhorias de poderes',menu:'Menu',chest:'Baú!',royalChest:'Baú real!',great:'Demais!',
   questsTitle:'Missões',daily:'Missões do dia',dailyNew:'novas à meia-noite',achievements:'Conquistas',cloaks:'Capas',cloaksFor:'por conquistas',back:'Voltar',
@@ -759,7 +759,7 @@ ev:{bats:'Os morcegos estão acordando',ghosts:'Fantasmas rondam a clareira',shr
 fn:{come:n=>`${n} está chegando!`,back:n=>`${n} voltou mais forte!`,down:(n,f)=>`${n} ${f?'derrotada':'derrotado'}!`,survived:t=>`Você sobreviveu ${t}. `,rec:(t,k)=>`${t}, derrotados: ${k}`}},
 
 ru:{name:'Русский',title:'Little Monk: Survive the Night',dec:',',
-ui:{streakLost:'Серия прервана',locked:'заблокирован',time:'Время',enemies:'Враги',kills:'Побеждено',tagline:'Продержись как можно дольше на лесной поляне. С каждой минутой ночь становится опаснее.',play:'Играть',upgrades:'Улучшения',quests:'Задания',
+ui:{startTitle:'Выбери начальную силу',startSub:'Новые силы ты получишь с новыми уровнями.',streakLost:'Серия прервана',locked:'заблокирован',time:'Время',enemies:'Враги',kills:'Побеждено',tagline:'Продержись как можно дольше на лесной поляне. С каждой минутой ночь становится опаснее.',play:'Играть',upgrades:'Улучшения',quests:'Задания',
   hint:'Води пальцем по экрану, чтобы двигаться. Атаки происходят сами. На компьютере: WASD или стрелки.',lvlTitle:'Новый уровень!',lvlSub:'Выбери одну силу',pause:'Пауза',yourPowers:'Твои силы',resume:'Продолжить',settings:'Настройки',endRun:'Завершить игру',
   statTime:'Время',statLvl:'Уровень',statKills:'Побеждено',amberEarned:'Получено янтаря',again:'Ещё раз',powerUpgrades:'Улучшения сил',menu:'Меню',chest:'Сундук!',royalChest:'Королевский сундук!',great:'Супер!',
   questsTitle:'Задания',daily:'Задания дня',dailyNew:'новые в полночь',achievements:'Достижения',cloaks:'Плащи',cloaksFor:'за достижения',back:'Назад',
@@ -983,7 +983,7 @@ function persist(){SAVE.ts=Date.now();store.set('swietlik-save',SAVE);cloudPush(
 function stats(u,m,inf){const g=k=>u[k]||0,f=inf||{},s={dmg:(1+.15*g('ostrosc'))*(1+.01*(f.gniew||0)),cd:Math.pow(.9,g('pospiech')),speed:150*(1+.12*g('buty')),magnet:70*(1+.4*g('magnes')),regen:.6*g('zywica'),maxHp:100+20*g('serce')+10*(f.zupa||0),wd:{},wc:{},sx:{}};
   for(const k of POW){const r=(m&&m[k])||{d:0,c:0,s:0};s.wd[k]=s.dmg*(1+.1*r.d);s.wc[k]=s.cd*(1-.06*r.c);s.sx[k]=r.s;}
   for(const e in EVO)if(u[e]){const a=EVO[e].a,b=EVO[e].b,d=Math.max(s.wd[a],s.wd[b]),c=Math.min(s.wc[a],s.wc[b]);s.wd[a]=s.wd[b]=d;s.wc[a]=s.wc[b]=c;}return s;}
-function newRun(demo){const up={iskra:1},meta=demo?blankMeta():JSON.parse(JSON.stringify(SAVE.meta));
+function newRun(demo){const up=demo?{iskra:1}:{},meta=demo?blankMeta():JSON.parse(JSON.stringify(SAVE.meta));
   return{demo,t:0,p:{x:0,y:0,hp:100,inv:0,walk:0,face:1},lvl:1,xp:0,need:need(1),kills:0,up,meta,s:stats(up,meta),en:[],pr:[],gem:[],fx:[],txt:[],orb:[],owls:[],beams:[],patch:[],
     clouds:[],balls:[],mets:[],wisps:[],eb:[],bkill:{},bseen:{},cd:{iskra:0,blysk:1.5,piorun:1,promien:.8,jezyny:.5,gwiazda:.8,purchawki:.6,ognik:.5},orbA:0,acc:0,ev:0,nid:1,shake:0,dawn:0,mv:false,over:0,lost:0,endT:0,pick:null,bossK:0,bossN:0,nextBoss:240,nextRing:120,ringN:0,nextDark:300,darkN:0,inf:{gniew:0,bryla:0,zupa:0},st:{elites:0,chests:0,golden:0,awak:0,evos:0,streak:0},stk:0,stkT:0,nextGold:100,bonusA:0,flash:0,recDone:0,goalsT:1,newGoals:[]};}
 
@@ -1412,12 +1412,12 @@ function hudUpd(){const sk=$('stk');if(mode==='menu'){sk.classList.remove('on');
 function banner(t){if(S&&S.demo)return;const b=$('banner');b.textContent=t;b.classList.remove('on');void b.offsetWidth;b.classList.add('on');}
 function ov(id){for(const o of document.querySelectorAll('.ov'))o.hidden=o.id!==id;$('hud').hidden=mode==='menu';}
 const pips=n=>'<span class="pips">'+[0,1,2,3,4].map(i=>`<i class="${i<n?'f':''}"></i>`).join('')+'</span>';
-function showLevel(){const o=$('opts');
+function showLevel(){const o=$('opts'),st=!!S.startPick,lc=$('lvl');lc.querySelector('h2').textContent=st?TX.ui.startTitle:TX.ui.lvlTitle;lc.querySelector('.sub').textContent=st?TX.ui.startSub:TX.ui.lvlSub;
   o.innerHTML=S.pick.map(k=>{let n,d,tag,cls='',star='';const L=S.up[k]||0;
     if(EVO[k]){const E=EVO[k];n=E.n;d=`${UP[E.a].n} + ${UP[E.b].n}. ${E.d}`;tag=`<span class="new evo">${TX.ui.tagEvo}</span>`;cls=' evo';}
     else if(INF[k]){const c=S.inf[k]||0;n=INF[k].n;d=INF[k].d;tag=`<span class="new inf">${c?tf(TX.ui.have,{n:c}):TX.ui.tagInf}</span>`;}
     else if(UP[k].w&&L===5){n=AWK[k].n;d=AWK[k].d;tag=`<span class="new aw">${TX.ui.tagAw}</span>`;cls=' awk';star='<b class="star">★</b>';}
-    else{n=UP[k].n;d=Array.isArray(UP[k].d)?UP[k].d[L]:UP[k].d;tag=L===0?`<span class="new">${TX.ui.tagNew}</span>`:pips(L+1);}
+    else{n=UP[k].n;d=Array.isArray(UP[k].d)?UP[k].d[L]:UP[k].d;tag=st?'':L===0?`<span class="new">${TX.ui.tagNew}</span>`:pips(L+1);}
     return `<button class="opt${cls}" data-k="${k}"><span class="tile">${icon(k,32)}${star}</span><span><b><span>${n}</span>${tag}</b><small>${d}</small></span></button>`;}).join('');
   o.classList.add('wait');setTimeout(()=>o.classList.remove('wait'),380);ov('lvl');}
 function applyPick(k){
@@ -1425,7 +1425,9 @@ function applyPick(k){
   if(INF[k]){S.inf[k]=(S.inf[k]||0)+1;S.s=stats(S.up,S.meta,S.inf);if(k==='zupa')S.p.hp=S.s.maxHp;return{k,n:INF[k].n,sub:INF[k].d};}
   S.up[k]=(S.up[k]||0)+1;S.s=stats(S.up,S.meta,S.inf);if(k==='serce')S.p.hp=Math.min(S.s.maxHp,S.p.hp+20);
   if(S.up[k]>5){S.st.awak++;return{k,n:AWK[k].n,sub:TX.ui.subAw};}return{k,n:UP[k].n,sub:S.up[k]===1?TX.ui.subNew:tf(TX.ui.subLvl,{n:S.up[k]})};}
-function choose(k){if(mode!=='lvl')return;applyPick(k);
+function choose(k){if(mode!=='lvl')return;
+  if(S.startPick){applyPick(k);S.startPick=0;S.pick=null;joy.id=null;mode='play';hc={};ov(null);sfx('buy',1);banner(TX.ev.start);return;}
+  applyPick(k);
   if(EVO[k]){banner(EVO[k].n+'!');S.shake=.4;sfx('win');}else if(INF[k]){if(k==='zupa')sfx('heal');}else if(S.up[k]>5){banner(AWK[k].n+'!');S.shake=.3;}
   S.pick=null;joy.id=null;mode='play';ov(null);checkLevel();}
 function renderBuild(){$('build').innerHTML=Object.keys(S.up).filter(k=>(UP[k]||EVO[k])&&S.up[k]).map(k=>`<span class="bi"><span class="tile">${icon(k,22)}</span>${EVO[k]?EVO[k].n+' '+TX.ui.evoSuffix:S.up[k]>5?AWK[k].n+' ★':UP[k].n+' '+(S.up[k]|0)}</span>`).join('');}
@@ -1472,7 +1474,9 @@ function menuRec(){$('rec').textContent=SAVE.best?tf(TX.ui.best,{r:recText(SAVE.
 function demoRun(){S=newRun(true);S.up={iskra:3,swietliki:2,gwiazda:2,sowa:1};S.s=stats(S.up,S.meta);
   for(let i=0;i<24;i++){const a=Math.random()*TAU,d=130+Math.random()*220;spawn(pickType(),Math.cos(a)*d,Math.sin(a)*d);}
   for(let i=0;i<60;i++)update(1/30);return S;}
-function start(){au();S=newRun(false);for(let i=0;i<10;i++){const a=i/10*TAU+Math.random()*.3,d=270+Math.random()*110;spawn('szlam',Math.cos(a)*d,Math.sin(a)*d);}mode='play';hc={};joy.id=null;ov(null);banner(TX.ev.start);}
+function start(){au();S=newRun(false);for(let i=0;i<10;i++){const a=i/10*TAU+Math.random()*.3,d=270+Math.random()*110;spawn('szlam',Math.cos(a)*d,Math.sin(a)*d);}
+  /* the run opens with a choice of three random weapons */
+  S.startPick=1;S.pick=POW.slice().sort(()=>Math.random()-.5).slice(0,3);mode='lvl';hc={};joy.id=null;showLevel();}
 function pause(){if(mode!=='play')return;mode='pause';joy.id=null;renderBuild();sndLabel();ov('pause');}
 function resume(){au();joy.id=null;if(S.pick){mode='lvl';showLevel();}else{mode='play';ov(null);}}
 function toMenu(){demoRun();mode='menu';menuRec();ov('menu');}
