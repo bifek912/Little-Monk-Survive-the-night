@@ -1,5 +1,5 @@
 /* Little Monk offline cache. Bump VERSION on every release so phones pick up the new game. */
-const VERSION='2026-12-01f';
+const VERSION='2026-12-01g';
 const CACHE='little-monk-'+VERSION;
 const FILES=["./", "index.html", "manifest.webmanifest", "fonts/fonts.css", "fonts/lilita-one-latin-400-normal.woff2", "fonts/lilita-one-latin-ext-400-normal.woff2", "fonts/nunito-cyrillic-600-normal.woff2", "fonts/nunito-cyrillic-800-normal.woff2", "fonts/nunito-cyrillic-ext-600-normal.woff2", "fonts/nunito-cyrillic-ext-800-normal.woff2", "fonts/nunito-latin-600-normal.woff2", "fonts/nunito-latin-800-normal.woff2", "fonts/nunito-latin-ext-600-normal.woff2", "fonts/nunito-latin-ext-800-normal.woff2", "icons/apple-touch-icon.png", "icons/favicon-64.png", "icons/icon-192.png", "icons/icon-512.png", "icons/maskable-512.png"];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting()));});

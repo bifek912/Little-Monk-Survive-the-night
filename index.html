@@ -1177,9 +1177,9 @@ function update(dt){
     for(let i=0;i<n;i++){const a=a0+(i-(n-1)/2)*.2;S.pr.push({x:p.x+Math.cos(a)*10,y:p.y-6,vx:Math.cos(a)*440,vy:Math.sin(a)*440,dmg:IS.d[L]*WD.iskra*(ev?2:aw?1.5:1),pc:aw?99:IS.p[L],life:1.1,hit:[],big:aw?1:0,ch:ev?1:0});}
     S.cd.iskra=IS.cd[L]*WC.iskra*(ev?.6:1);sfx('shot');}}}
   /* Świetliki; with Sowa evolves into Nocni łowcy */
-  if(u.swietliki||u.lowcy){const ev=!!u.lowcy,L=ev?4:Math.min(4,u.swietliki-1),n=SW.n[L]+SX.swietliki+(ev?3:0),R0=SW.r[L]*(ev?1.15:1),rings=(ev||u.swietliki>5)?2:1,dm=SW.d[L]*WD.swietliki*(ev?1.8:1);S.orbA+=3.1/WC.swietliki*dt;S.orb=[];
+  if(u.swietliki||u.lowcy){const ev=!!u.lowcy,L=ev?4:Math.min(4,u.swietliki-1),n=SW.n[L]+SX.swietliki+(ev?3:0),R0=SW.r[L]*(ev?1.15:1),rings=(ev||u.swietliki>5)?2:1,dm=SW.d[L]*WD.swietliki*(ev?1.8:1);S.orbA+=3.1/WC.swietliki*dt;S.orb=[];S.orbS=(ev||u.swietliki>5)?1.45:1;
     for(let i=0;i<n*rings;i++){const outer=i>=n,a=(outer?-S.orbA*1.3:S.orbA)+(i%n)/n*TAU,R=outer?R0*1.7:R0,fx=p.x+Math.cos(a)*R,fy=p.y-4+Math.sin(a)*R;S.orb.push([fx,fy]);
-      near(fx,fy,40,e=>{if(e.oh>0)return;const dx=e.x-fx,dy=e.y-fy;if(dx*dx+dy*dy<(e.r+8)**2){e.oh=.35*WC.swietliki;hurt(e,dm,dx*3,dy*3);}});}}
+      near(fx,fy,40,e=>{if(e.oh>0)return;const dx=e.x-fx,dy=e.y-fy;if(dx*dx+dy*dy<(e.r+8*S.orbS)**2){e.oh=.35*WC.swietliki;hurt(e,dm,dx*3,dy*3);}});}}
   else S.orb=[];
   /* Błysk latarni; with Promień evolves into Słoneczna latarnia */
   if(u.blysk||u.slonce){const ev=!!u.slonce,L=ev?4:Math.min(4,u.blysk-1),aw=ev||u.blysk>5;S.cd.blysk-=dt;if(S.cd.blysk<=0){S.cd.blysk=(ev?2.2:BL.cd[L])*WC.blysk;const R=BL.r[L]*(1+.15*SX.blysk)*(ev?1.6:aw?1.5:1);S.fx.push({t:'ring',x:p.x,y:p.y,r:R,l:.45,m:.45});
@@ -1278,7 +1278,7 @@ function nextToast(){const t=$('toast'),h=TQ.shift();if(!h){tBusy=false;return;}
 function die(){const p=S.p;S.over=1;S.lost=1;S.endT=1.1;p.hp=0;burst(p.x,p.y,'#4cc3d9',24,60);burst(p.x,p.y,'#ffc94a',14,60);sfx('die');}
 function checkLevel(){if(mode==='play'&&!S.demo&&!S.over&&S.xp>=S.need){S.xp-=S.need;S.lvl++;S.need=need(S.lvl);S.pick=rollChoices();mode='lvl';sfx('lvl');showLevel();}}
 function rollChoices(){const used=new Set(),evo=[];
-  for(const e in EVO){const E=EVO[e];if(S.up[e]){used.add(E.a);used.add(E.b);}else if((S.up[E.a]||0)>=5&&(S.up[E.b]||0)>=5)evo.push(e);}
+  for(const e in EVO){const E=EVO[e];if(S.up[e]){used.add(E.a);used.add(E.b);}else if((S.up[E.a]||0)>=6&&(S.up[E.b]||0)>=6)evo.push(e);}
   const owned=POW.filter(k=>S.up[k]).length+Object.keys(EVO).filter(e=>S.up[e]).length;
   const pool=Object.keys(UP).filter(k=>{if(used.has(k))return false;const L=S.up[k]||0;if(UP[k].w)return L===5||(L<5&&!(L===0&&owned>=5));return L<5;})
     .map(k=>({k,w:UP[k].w?((S.up[k]||0)===5?2.2:S.up[k]?1.6:1.3):1})),out=evo.sort(()=>Math.random()-.5).slice(0,2);
@@ -1354,7 +1354,7 @@ function render(){
   if(S.pr.length){cx.lineCap='round';const seg=()=>{cx.beginPath();for(const b of S.pr){cx.moveTo(b.x-b.vx*.035,b.y-b.vy*.035);cx.lineTo(b.x,b.y);}cx.stroke();};
     cx.strokeStyle='rgba(255,201,74,.45)';cx.lineWidth=8;seg();cx.strokeStyle='#fff4c4';cx.lineWidth=3;seg();}
   if(S.pr.some(b=>b.big)){cx.strokeStyle='rgba(140,230,255,.5)';cx.lineWidth=14;cx.beginPath();for(const b of S.pr)if(b.big){cx.moveTo(b.x-b.vx*.05,b.y-b.vy*.05);cx.lineTo(b.x,b.y);}cx.stroke();cx.fillStyle='#fff';cx.beginPath();for(const b of S.pr)if(b.big)ell(b.x,b.y,4,4);cx.fill();}
-  if(!S.lost&&S.orb.length){cx.fillStyle='rgba(255,240,140,.25)';cx.beginPath();for(const o of S.orb)ell(o[0],o[1],8,8);cx.fill();cx.fillStyle='#fff6b0';cx.beginPath();for(const o of S.orb)ell(o[0],o[1],3.4,3.4);cx.fill();}
+  if(!S.lost&&S.orb.length){const zs=S.orbS||1;cx.fillStyle='rgba(255,240,140,.25)';cx.beginPath();for(const o of S.orb)ell(o[0],o[1],8*zs,8*zs);cx.fill();cx.fillStyle='#fff6b0';cx.beginPath();for(const o of S.orb)ell(o[0],o[1],3.4*zs,3.4*zs);cx.fill();}
   for(const f of S.fx){const a=f.l/f.m;
     if(f.t==='p'){cx.globalAlpha=a;cx.fillStyle=f.c;cx.fillRect(f.x-f.r,f.y-f.r,f.r*2,f.r*2);}
     else if(f.t==='ring'){const r=f.r*(1-a*a*.75);cx.globalAlpha=1;cx.fillStyle=`rgba(255,220,120,${a*.12})`;cx.strokeStyle=`rgba(255,220,120,${a*.8})`;cx.lineWidth=10*a+2;cx.beginPath();cx.arc(f.x,f.y,r,0,TAU);cx.fill();cx.stroke();}
